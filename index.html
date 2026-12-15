@@ -71,6 +71,24 @@
       margin-bottom: 6px;
     }
 
+    .fold-list li.is-folded {
+      display: none;
+    }
+
+    .fold-toggle {
+      margin: 2px 0 8px;
+      padding: 0;
+      border: none;
+      background: none;
+      color: #0366d6;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .fold-toggle:hover {
+      text-decoration: underline;
+    }
+
     strong {
       font-weight: 700;
     }
@@ -378,16 +396,8 @@
   </div>
   </div>
 
-  <h2>Publications & Works</h2>
-  <ul>
-    <li>
-      Tao Zhang*, <strong>Peineng Zhong</strong>, Zhongxian Zhao, Guangfei Zhang, Lusi Wang, Zeng Zhao, Qichen Sun, Kun Xu, Xilun Ding.
-      Development and testing of a sealing and water content measurement system for drilling and sampling in a simulated lunar polar environment [J]. Acta Astronautica, 2025.（学生一作）
-    </li>
-    <li>
-      <strong>Peineng Zhong</strong>, Lusi Wang, Guangfei Zhang, Jinchang Xu, Supin Wang, Suolai Zhang, Kun Xu, Xilun Ding, Tao Zhang*.
-      Thermal-vacuum regolith environment simulator for drilling tests in lunar polar regions [J]. Acta Astronautica, 2025, 229:13-26.
-    </li>
+  <h2 id="paper">Paper</h2>
+  <ul id="paper-list" class="fold-list">
     <li>
       Guangfei Zhang, Zhongxian Zhao, <strong>Peineng Zhong</strong>, Zeng Zhao, Lusi Wang, Qichen Sun, Guoxin Wang, Xingwang Zhang, Weinan Chen, Yisheng Guan, Kun Xu, Xilun Ding, Tao Zhang*.
       Design, Analysis, and Verification of a Sealed Container for Lunar Regolith Simulant Containing Water Ice [J]. Chinese Journal of Mechanical Engineering, 2026, 100275.
@@ -397,12 +407,36 @@
       Design and Experimental of a Bio-inspired Tendon-driven Space Manipulator [C]// 2025 International Conference on Biomimetic Intelligence and Robotics (ICBIR 2025), Aug. 26-28, 2025, Zhangye, China, Procedia Computer Science, 271: 86-92.
     </li>
     <li>
+      <strong>Peineng Zhong</strong>, Lusi Wang, Guangfei Zhang, Jinchang Xu, Supin Wang, Suolai Zhang, Kun Xu, Xilun Ding, Tao Zhang*.
+      Thermal-vacuum regolith environment simulator for drilling tests in lunar polar regions [J]. Acta Astronautica, 2025, 229:13-26.
+    </li>
+    <li>
+      Tao Zhang*, <strong>Peineng Zhong</strong>, Zhongxian Zhao, Guangfei Zhang, Lusi Wang, Zeng Zhao, Qichen Sun, Kun Xu, Xilun Ding.
+      Development and testing of a sealing and water content measurement system for drilling and sampling in a simulated lunar polar environment [J]. Acta Astronautica, 2025.（学生一作）
+    </li>
+    <li>
       <strong>Peineng Zhong</strong>, Jinchang Xu, Lusi Wang*, Zeng Zhao, Qichen Sun, Ting Zeng, Haotian Wang, Jiabin Liu, Riyue Wu, Jiawei Dong, Kun Xu, and Tao Zhang*.
       Design and Experiments of a Regolith Environment Simulator for Lunar Polar Region Exploration [C]// 2023 International Conference on Mechanical Design (ICMD 2023), Oct. 20-22, 2023, Chengdu, China, Springer, 2647-2658.（第一作者）
     </li>
     <li>
       Riyue Wu, Wei Wang, Jiabin Liu, Zeng Zhao, Jiawei Dong, Zhiwei Long, Lin Zhong, Jinchang Xu, Jian Li, <strong>Peineng Zhong</strong>, Kun Xu, and Tao Zhang*.
       Mechanism Design of a Self-submersible Planetary Drilling and Sampling Robot [C]// 2023 International Conference on Mechanical Design (ICMD 2023), Oct. 20-22, 2023, Chengdu, China, Springer, 2165-2177.
+    </li>
+  </ul>
+
+  <h2 id="patent">Patent</h2>
+  <ul id="patent-list" class="fold-list">
+    <li>
+      张涛，<strong>钟沛能</strong>，许锦昌，张广飞，赵曾，赵忠贤，刘家斌，武日月，董佳伟，王伟．一种星壤自动收集封装设备．
+      （专利号：ZL202311111396.2，申请日期：2023-08-30，授权日：2025-12-26）.
+    </li>
+    <li>
+      张涛，<strong>钟沛能</strong>，许锦昌，刘家斌，张广飞，叶旻辉，武日月，董佳伟．一种具有测温系统的钻具．
+      （专利号：ZL202311454611.9，申请日：2023-11-02，授权日：2025-09-09）.
+    </li>
+    <li>
+      张涛，许锦昌，刘家斌，於双飞，王伟，<strong>钟沛能</strong>，董佳伟，武日月．一种时空特征融合的月壤钻进温度实时预测方法．
+      （专利号：ZL202310988923.1，申请日：2023-08-07，授权日：2025-09-02）.
     </li>
     <li>
       张涛，张广飞，<strong>钟沛能</strong>，许锦昌，龙志炜，叶旻辉，武日月，刘家斌．一种月壤样品储存容器．
@@ -411,10 +445,6 @@
     <li>
       张涛，龙志炜，黄玉智，武日月，叶旻辉，刘家斌，陈颖强，<strong>钟沛能</strong>，张广飞．一种用于评估潜探器性能的实验装置．
       （申请号：2024104563517，申请日：2024-04-16）.
-    </li>
-    <li>
-      张涛，<strong>钟沛能</strong>，许锦昌，刘家斌，张广飞，叶旻辉，武日月，董佳伟．一种具有测温系统的钻具．
-      （专利号：ZL202311454611.9，申请日：2023-11-02，授权日：2025-09-09）.
     </li>
     <li>
       刘家斌，张涛，叶旻辉，武日月，<strong>钟沛能</strong>，许锦昌．一种多杆接卸式旋转冲击螺旋钻机．
@@ -427,14 +457,6 @@
     <li>
       张涛，许锦昌，<strong>钟沛能</strong>，王露斯，张广飞，刘家斌，赵曾，赵忠贤，孙启臣，徐坤，丁希仑．一种模拟钻探月球永久阴影区的实验设备．
       （申请号：2023111284044，申请日：2023-09-01）.
-    </li>
-    <li>
-      张涛，<strong>钟沛能</strong>，许锦昌，张广飞，赵曾，赵忠贤，刘家斌，武日月，董佳伟，王伟．一种星壤自动收集封装设备．
-      （专利号：ZL202311111396.2，申请日期：2023-08-30，授权日：2025-12-26）.
-    </li>
-    <li>
-      张涛，许锦昌，刘家斌，於双飞，王伟，<strong>钟沛能</strong>，董佳伟，武日月．一种时空特征融合的月壤钻进温度实时预测方法．
-      （专利号：ZL202310988923.1，申请日：2023-08-07，授权日：2025-09-02）.
     </li>
     <li>
       张涛，武日月，龙志炜，张银梁，陈颖强，黄玉智，董佳伟，<strong>钟沛能</strong>．一种锚定装置及星壤掘进机器人．
@@ -498,6 +520,38 @@
         closeLightbox();
       }
     });
+
+    function setupFoldList(listId) {
+      const list = document.getElementById(listId);
+      if (!list) return;
+
+      const items = [...list.querySelectorAll(":scope > li")];
+      const limit = 5;
+      if (items.length <= limit) return;
+
+      const hidden = items.slice(limit);
+      hidden.forEach((item) => item.classList.add("is-folded"));
+
+      const rest = hidden.length;
+      const showLabel = "展开其余 " + rest + " 条";
+      const hideLabel = "收起";
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "fold-toggle";
+      button.setAttribute("aria-expanded", "false");
+      button.setAttribute("aria-controls", listId);
+      button.textContent = showLabel;
+      button.addEventListener("click", function () {
+        const expanded = button.getAttribute("aria-expanded") === "true";
+        hidden.forEach((item) => item.classList.toggle("is-folded", expanded));
+        button.setAttribute("aria-expanded", expanded ? "false" : "true");
+        button.textContent = expanded ? showLabel : hideLabel;
+      });
+      list.insertAdjacentElement("afterend", button);
+    }
+
+    setupFoldList("paper-list");
+    setupFoldList("patent-list");
   </script>
 </body>
 </html>
